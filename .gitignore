@@ -1,0 +1,10 @@
+*.csv
+venv/
+.venv/
+env/
+.env/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+fabric_connection.ipynb
+UCONN Undergrad Admissions Capstone Project Data Dictionary.md
